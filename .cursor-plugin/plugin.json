@@ -1,0 +1,20 @@
+{
+  "name": "bot-design",
+  "displayName": "Bot design",
+  "version": "1.0.0",
+  "description": "Builds or rewrites a Grok Bot: a short profile, a live readback, and a dry run.",
+  "author": {
+    "name": "Rushabh Shah"
+  },
+  "homepage": "https://github.com/rxshah/bot-design",
+  "repository": "https://github.com/rxshah/bot-design",
+  "license": "MIT",
+  "keywords": [
+    "bot-design",
+    "grok-bot",
+    "profile",
+    "fleet"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}
