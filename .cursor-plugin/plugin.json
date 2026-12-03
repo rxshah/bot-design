@@ -16,5 +16,6 @@
     "fleet"
   ],
   "category": "productivity",
+  "logo": "assets/icon.png",
   "skills": "./skills/"
 }

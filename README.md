@@ -1,5 +1,7 @@
 # Bot design
 
+<img src="assets/icon.png" width="128">
+
 Bot design is the skill a Grok Bot loads when it creates a new bot or rewrites an existing bot's instructions. It produces a short profile, a live readback of that profile, a dry run with real data and no sends, and a one-job line registered with the chief-of-staff bot.
 
 ## Install
